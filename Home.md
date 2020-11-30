@@ -25,9 +25,9 @@
 |PUT|/target|[목표일, 목표 레벨 수정]()|[영은](https://github.com/yesfordev)|
 |PUT|/target/solve|[목표 문제수 저장(row update)]()|[영은](https://github.com/yesfordev)|
 
-### 📍주차별 회원이 푼 문제 목표📍
+### 📍회원이 푼 문제, 목표📍
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
 |GET|/achieveRate?part={part}|[해당 파트 주차 달성률]()|[영은](https://github.com/yesfordev)|
-|POST|/solvedWeek|[주차에 해당 회원이 푼 문제 저장]()|[영은](https://github.com/yesfordev)|
+|POST|/solved|[푼 문제 저장 및 주차에 해당 회원이 푼 문제 저장]()|[영은](https://github.com/yesfordev)|
 |DELETE||[매주 월요일 오전 12시에 해당 주차에 푼 문제 전체 삭제]()|[영은](https://github.com/yesfordev)|
