@@ -1,7 +1,7 @@
 # **Tost_Server**
 
 <br>
-base url: http://13.124.234.226:8080
+### base url: http://13.124.234.226:8080
 <br>
 ### 📍복습하기📍
 |Method | Route | Info| Manager|
