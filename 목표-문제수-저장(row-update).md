@@ -31,7 +31,7 @@ token: token
 
 - Status Code: 200 OK
 
-#### 수정 실패 (바디값 오류)
+#### 수정 실패 (바디값 오류, 토큰 없을 때)
 
 - Status Code: 400 Bad Request
 
