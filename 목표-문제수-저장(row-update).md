@@ -37,6 +37,10 @@ token: token
 - Status Code: 400 Bad Request
 <br>
 
+#### 해당 회원의 목표가 저장되어있지 않을 때
+- Status Code: 404 Not Found
+<br>
+
 #### 인증 실패
 
 - Status Code: 401 Unauthorized
