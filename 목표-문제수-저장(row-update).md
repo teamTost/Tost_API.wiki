@@ -31,14 +31,17 @@ token: token
 
 - Status Code: 200 OK
 <br>
+
 #### 수정 실패 (바디값 오류, 토큰 없을 때)
 
 - Status Code: 400 Bad Request
 <br>
+
 #### 인증 실패
 
 - Status Code: 401 Unauthorized
 <br>
+
 #### INTERNAL SERVER ERROR
 
 - Status Code: 500 Internal Server Error
