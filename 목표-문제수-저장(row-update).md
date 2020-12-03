@@ -33,7 +33,7 @@ token: token
 
 #### 수정 실패 (바디값 오류)
 
-- Status Code: 400 BAD REQUEST
+- Status Code: 400 Bad Request
 
 #### 인증 실패
 
