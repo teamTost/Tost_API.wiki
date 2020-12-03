@@ -31,7 +31,7 @@
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
 |GET|/achieveRate?part={part}|[해당 파트 주차 달성률 조회]()|[영은](https://github.com/yesfordev)|
-|POST|/solved|[푼 문제 저장 및 주차에 푼 문제 저장]()|[영은](https://github.com/yesfordev)|
+|POST|/solved|[푼 문제 저장 및 주차에 푼 문제 저장]()|[영은, 효원](https://github.com/yesfordev)|
 |GET|/part/{part}|[해당 파트 목표 문제, 완료 문제, 남은 문제 조회]()|[영은](https://github.com/yesfordev)|
 |DELETE|서버내에서 처리|[매주 월요일 오전 12시에 해당 주차에 푼 문제 전체 삭제]()|[영은](https://github.com/yesfordev)|
 
