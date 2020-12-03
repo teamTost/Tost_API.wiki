@@ -14,6 +14,10 @@
 |POST|/login/google|[구글 로그인](https://github.com/teamTost/Tost_API/wiki/%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|[영은](https://github.com/yesfordev)|
 |POST|/login/apple|[애플 로그인]()|[영은](https://github.com/yesfordev)|
 
+### 📍회원 정보📍
+|Method | Route | Info| Manager|
+|-------|-------|-----|-----|
+|GET|/users|[회원 정보 조회]()|[영은](https://github.com/yesfordev)|
 
 ### 📍회원 목표📍
 |Method | Route | Info| Manager|
@@ -34,4 +38,4 @@
 ### 📍시험📍
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
-|GET|/test/{testNum}|[모의고사 번호로 테스트 문제 조회](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC-%EB%B2%88%ED%98%B8%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
+|GET|/test/{testNum}|[모의고사 번호로 시험 문제 조회](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC-%EB%B2%88%ED%98%B8%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
