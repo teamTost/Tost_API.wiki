@@ -41,5 +41,5 @@ token: token
 
 #### INTERNAL SERVER ERROR
 
-- Status Code: 500 INTERNAL SERVER ERROR
+- Status Code: 500 Internal Server Error
 
