@@ -32,7 +32,7 @@ token: token
 - Status Code: 200 OK
 <br>
 
-#### 수정 실패 (바디값 오류, 토큰 없을 때)
+#### 바디값 오류, 토큰 없을 때
 
 - Status Code: 400 Bad Request
 <br>
