@@ -1,5 +1,8 @@
 # **Tost_Server**
 #### base url: http://13.124.234.226:8080
+
+<br>
+
 ### 📍복습하기📍
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
@@ -7,6 +10,14 @@
 |DELETE|/deleteBookmark|[북마크 해제]()|[효원](https://github.com/Jeong-Hyowon)|
 |GET|/reviewList?part=#{part}|[복습하기 뷰]()|[효원](https://github.com/Jeong-Hyowon)|
 
+### 📍PUSH 알림📍
+| Info| Manager|
+|-----|-----|
+|시험접수 마감 D-1|[효원](https://github.com/Jeong-Hyowon)|
+|목표 달성률|[효원](https://github.com/Jeong-Hyowon)|
+|목표 설정|[효원](https://github.com/Jeong-Hyowon)|
+|목표 초기화 알림|[효원](https://github.com/Jeong-Hyowon)|
+|2일동안 접속안 한 유저|[효원](https://github.com/Jeong-Hyowon)|
 
 ### 📍로그인📍
 |Method | Route | Info| Manager|
@@ -31,7 +42,7 @@
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
 |GET|/achieveRate?part={part}|[해당 파트 주차 달성률 조회](https://github.com/teamTost/Tost_API/wiki/%ED%95%B4%EB%8B%B9-%ED%8C%8C%ED%8A%B8-%EC%A3%BC%EC%B0%A8-%EB%8B%AC%EC%84%B1%EB%A5%A0-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
-|POST|/solved|[푼 문제 저장 및 주차에 푼 문제 저장](https://github.com/teamTost/Tost_API/wiki/%ED%91%BC-%EB%AC%B8%EC%A0%9C-%EC%A0%80%EC%9E%A5-%EB%B0%8F-%EC%A3%BC%EC%B0%A8%EC%97%90-%ED%91%BC-%EB%AC%B8%EC%A0%9C-%EC%A0%80%EC%9E%A5)|효원, 영은|
+|POST|/solved|[푼 문제 저장 및 주차에 푼 문제 저장](https://github.com/teamTost/Tost_API/wiki/%ED%91%BC-%EB%AC%B8%EC%A0%9C-%EC%A0%80%EC%9E%A5-%EB%B0%8F-%EC%A3%BC%EC%B0%A8%EC%97%90-%ED%91%BC-%EB%AC%B8%EC%A0%9C-%EC%A0%80%EC%9E%A5)|[효원](https://github.com/Jeong-Hyowon), [영은](https://github.com/yesfordev)|
 |GET|/part/{part}|[해당 파트 목표 문제, 완료 문제, 남은 문제 조회](https://github.com/teamTost/Tost_API/wiki/%ED%95%B4%EB%8B%B9-%ED%8C%8C%ED%8A%B8-%EB%AA%A9%ED%91%9C-%EB%AC%B8%EC%A0%9C,-%EC%99%84%EB%A3%8C-%EB%AC%B8%EC%A0%9C,-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
 |DELETE|서버내에서 처리|[매주 월요일 오전 12시에 해당 주차에 푼 문제 전체 삭제]()|[영은](https://github.com/yesfordev)|
 
