@@ -23,7 +23,7 @@
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
 |POST|/login/google|[구글 로그인](https://github.com/teamTost/Tost_API/wiki/%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|[영은](https://github.com/yesfordev)|
-|POST|/login/apple|[애플 로그인]()|[효원](https://github.com/Jeong-Hyowon)|
+|POST|/login/apple|[애플 로그인](https://github.com/teamTost/Tost_API/wiki/%EC%95%A0%ED%94%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|[효원](https://github.com/Jeong-Hyowon)|
 
 ### 📍회원 정보📍
 |Method | Route | Info| Manager|
