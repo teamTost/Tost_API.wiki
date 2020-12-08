@@ -6,7 +6,7 @@
 ### 📍복습하기📍
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
-|POST|/addBookmark|[북마크 설정]()|[효원](https://github.com/Jeong-Hyowon)|
+|POST|/addBookmark|[북마크 설정](https://github.com/teamTost/Tost_API/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%84%A4%EC%A0%95)|[효원](https://github.com/Jeong-Hyowon)|
 |DELETE|/deleteBookmark|[북마크 해제]()|[효원](https://github.com/Jeong-Hyowon)|
 |GET|/reviewList?part=#{part}|[복습하기 뷰]()|[효원](https://github.com/Jeong-Hyowon)|
 
