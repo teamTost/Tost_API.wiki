@@ -7,7 +7,7 @@
 |Method | Route | Info| Manager|
 |-------|-------|-----|-----|
 |POST|/addBookmark|[북마크 설정](https://github.com/teamTost/Tost_API/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%84%A4%EC%A0%95)|[효원](https://github.com/Jeong-Hyowon)|
-|DELETE|/deleteBookmark|[북마크 해제]()|[효원](https://github.com/Jeong-Hyowon)|
+|DELETE|/deleteBookmark|[북마크 해제](https://github.com/teamTost/Tost_API/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%ED%95%B4%EC%A0%9C)|[효원](https://github.com/Jeong-Hyowon)|
 |GET|/reviewList?part=#{part}|[복습하기 북마크 뷰](https://github.com/teamTost/Tost_API/wiki/%EB%B3%B5%EC%8A%B5%ED%95%98%EA%B8%B0-%EB%B6%81%EB%A7%88%ED%81%AC-%EB%B7%B0)|[효원](https://github.com/Jeong-Hyowon)|
 
 ### 📍PUSH 알림📍
