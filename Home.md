@@ -35,6 +35,7 @@
 |-------|-------|-----|-----|
 |GET|/target|[목표일, 목표레벨, 목표문제수 조회](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A9%ED%91%9C%EC%9D%BC,-%EB%AA%A9%ED%91%9C%EB%A0%88%EB%B2%A8,-%EB%AA%A9%ED%91%9C%EB%AC%B8%EC%A0%9C%EC%88%98-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
 |POST|/target|[목표일, 목표 레벨 저장 및 수정](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A9%ED%91%9C%EC%9D%BC,-%EB%AA%A9%ED%91%9C-%EB%A0%88%EB%B2%A8-%EC%A0%80%EC%9E%A5)|[영은](https://github.com/yesfordev)|
+|PUT|/target|[목표날짜 지난 후에 목표일, 목표 레벨 수정](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A9%ED%91%9C%EB%82%A0%EC%A7%9C-%EC%A7%80%EB%82%9C-%ED%9B%84%EC%97%90-%EB%AA%A9%ED%91%9C%EC%9D%BC,-%EB%AA%A9%ED%91%9C-%EB%A0%88%EB%B2%A8-%EC%88%98%EC%A0%95)|[영은](https://github.com/yesfordev)|
 |PUT|/target/solve|[목표 문제수 저장(row update)](https://github.com/teamTost/Tost_API/wiki/%EB%AA%A9%ED%91%9C-%EB%AC%B8%EC%A0%9C%EC%88%98-%EC%A0%80%EC%9E%A5(row-update))|[영은](https://github.com/yesfordev)|
 |GET|/target/isUpdate|[해당 회원의 목표문제수가 업데이트 되어있는지 조회](https://github.com/teamTost/Tost_API/wiki/%ED%95%B4%EB%8B%B9-%ED%9A%8C%EC%9B%90%EC%9D%98-%EB%AA%A9%ED%91%9C%EB%AC%B8%EC%A0%9C%EC%88%98%EA%B0%80-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%90%98%EC%96%B4%EC%9E%88%EB%8A%94%EC%A7%80-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
 
