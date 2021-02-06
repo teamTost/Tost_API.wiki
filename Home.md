@@ -1,5 +1,5 @@
 # **Tost_Server**
-#### base url: https://13.124.234.226:8080 (https://teamtost.com:8080)
+#### base url: https://teamtost.com:8080
 
 <br>
 
