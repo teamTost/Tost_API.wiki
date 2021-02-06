@@ -1,5 +1,6 @@
 # **Tost_Server**
-#### base url: https://teamtost.com:8080
+#### base url: https://teamtost.com:8080 
+#### https://13.124.234.226:8080 로 하면 https 적용 안될거야
 
 <br>
 
