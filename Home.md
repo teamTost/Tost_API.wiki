@@ -32,6 +32,7 @@
 |-------|-------|-----|-----|
 |GET|/users|[회원 정보 조회](https://github.com/teamTost/Tost_API/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)|[영은](https://github.com/yesfordev)|
 |DELETE|/users/deleteUser|[회원탈퇴](https://github.com/teamTost/Tost_API/wiki/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)|[효원](https://github.com/Jeong-Hyowon)|
+|PUT|/users/nickname|[회원 닉네임 저장 및 수정](https://github.com/teamTost/Tost_API/wiki/%ED%9A%8C%EC%9B%90-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A0%80%EC%9E%A5-%EB%B0%8F-%EC%88%98%EC%A0%95)|[영은](https://github.com/yesfordev)|
 
 ### 📍회원 목표📍
 |Method | Route | Info| Manager|
