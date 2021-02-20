@@ -2,7 +2,7 @@
 #### base url: https://teamtost.com
 #### https://13.124.234.226:8080 로 하면 https 적용 안될거야
 
-#### ❗️[application.properties 설정 참고!](https://github.com/teamTost/Tost_API/wiki/application.properties-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0!)
+### ❗️[application.properties 설정 참고!](https://github.com/teamTost/Tost_API/wiki/application.properties-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0!)
 <br>
 
 ### 📍복습하기📍
