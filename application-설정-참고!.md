@@ -1,9 +1,8 @@
 # application.properties 
-<br>
-## spring.profiles.active=dev 로 설정시
+### spring.profiles.active=dev 로 설정시
 application-dev.proerties 설정이 반영된다. 
-<br>
-## spring.profiles.active=prod 로 설정시
+
+### spring.profiles.active=prod 로 설정시
 application-prod.properties 설정이 반영된다.
 
 <br>
